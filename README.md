@@ -1,6 +1,7 @@
 <div align="center" width="50">
 
 <img src="https://github.com/khoitadev/khoitadev/blob/main/images/animation.gif?raw=true" href="https://github.com/khoitadev" alt="Hello Coders" width="60%"/> <br>
+<br>
 <img src="https://github.com/khoitadev/khoitadev/blob/main/images/dev-working_rounded.gif?raw=true" href="https://github.com/khoitadev" alt="Workspace"  width="40%"/><br> 
 
 
@@ -141,5 +142,8 @@ class About extends Me {
 <img src="https://github.com/khoitadev/khoitadev/blob/main/images/Relieved%20Face.png?raw=true" width="10%" alt="It's working!"/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://github.com/khoitadev/khoitadev/blob/main/images/Astonished%20Face.png?raw=true" width="10%" alt="It's working but you don't know how!"/><br>
+
+<br>
+<img src="https://github.com/khoitadev/khoitadev/blob/main/images/dino_rounded.gif?raw=true" alt="Dino" width="50%"/><br>
 
 </div>
