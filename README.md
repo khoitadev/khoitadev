@@ -114,7 +114,7 @@ class About extends Me {
 -  <img alt="GIF" src="https://github.com/khoitadev/khoitadev/blob/main/images/Developer.gif" width="25" /> &nbsp; I’m currently learning **Cloud**. <img align="right" src="https://github.com/khoitadev/khoitadev/blob/main/images/Penguin.png?raw=true" alt="Penguin" width="15%" /><br>
 - <img src="https://github.com/khoitadev/khoitadev/blob/main/images/hyperkitty.gif?raw=true" width="20" />&nbsp;&nbsp;&nbsp; I like exploring **AWS**. <br>
 - <img src="https://github.com/khoitadev/khoitadev/blob/main/images/message.gif?raw=true" width="25" />&nbsp;&nbsp; Ask me about **Tech, Movies, or anything**. <br>
-- <img src="https://github.com/khoitadev/khoitadev/blob/main/images/letterbox.gif?raw=true" width="25" /> &nbsp; Find me on Telegram: **khoitadev(https://t.me/khoita167601)**<br>
+- <img src="https://github.com/khoitadev/khoitadev/blob/main/images/letterbox.gif?raw=true" width="25" /> &nbsp; Find me on Telegram: [![telegram badge](https://img.shields.io/badge/khoitadev-grey?style=flat&logo=telegram)](https://t.me/khoita167601)<br>
 - &nbsp;&nbsp;<img src="https://github.com/khoitadev/khoitadev/blob/main/images/lightning.gif?raw=true" width="12" />&nbsp;&nbsp;&nbsp;&nbsp;Fun fact: Banging your head against a wall for one hour burns **150 calories**.<br>
 
 <div align="center" >
